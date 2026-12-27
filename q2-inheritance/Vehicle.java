@@ -1,4 +1,4 @@
-// Name: Emmanuel Boateng
+// Name: Emmanuel Boateng 
 // Student ID: 22487579
 // Question 2: Inheritance (parent class for all vehicles)
 
