@@ -1,8 +1,8 @@
 # DCIT 201 Assignment 1: Object-Oriented Programming Principles in Java
 
-* **Full name:** [FULL_NAME]
-* **Student ID:** 22487679
-* **Repository:** https://github.com/boat019955/dcit201-assignment1-java-22487679
+* **Full name:** Emmanuel Boateng
+* **Student ID:** 22487579
+* **Repository:** https://github.com/boat019955/dcit201-assignment1-java-22487579
 
 ## Contents
 

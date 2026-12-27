@@ -1,5 +1,5 @@
-// Name: [FULL_NAME]
-// Student ID: 22487679
+// Name: Emmanuel Boateng
+// Student ID: 22487579
 // Question 3: Polymorphism (parent class, salaried staff)
 
 public class Employee {

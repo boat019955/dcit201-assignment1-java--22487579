@@ -1,5 +1,5 @@
-// Name: [FULL_NAME]
-// Student ID: 22487679
+// Name: Emmanuel Boateng
+// Student ID: 22487579
 // Question 4: Abstraction (service that works with any kind of notification)
 
 import java.util.ArrayList;
