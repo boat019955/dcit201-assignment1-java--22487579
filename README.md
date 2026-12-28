@@ -1,4 +1,4 @@
-# DCIT 201 Assignment 1: Object-Oriented Programming Principles in Java
+# DCIT 201 Assignment 1: Object-Oriented Programming Principles in Java 
 
 * **Full name:** Emmanuel Boateng
 * **Student ID:** 22487579
