@@ -1,5 +1,5 @@
 // Name: Emmanuel Boateng
-// Student ID: 22487579
+// Student ID: 22487579 
 // Question 4: Abstraction (SMS)
 
 public class SmsNotification extends Notification implements Schedulable {
