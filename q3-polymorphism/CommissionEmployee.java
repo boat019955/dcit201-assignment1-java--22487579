@@ -1,5 +1,5 @@
 // Name: Emmanuel Boateng
-// Student ID: 22487579
+// Student ID: 22487579 
 // Question 3: Polymorphism (sales staff on commission)
 
 public class CommissionEmployee extends Employee {
